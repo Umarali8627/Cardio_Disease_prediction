@@ -1,12 +1,13 @@
-🫀 Cardio Disease Prediction using Machine Learning
-📌 Project Overview
+## 🫀 Cardio Disease Prediction using Machine Learning
+
+## 📌 Project Overview
 
 This project focuses on predicting cardiovascular (heart) disease using machine learning techniques.
 By analyzing patient health data, the model helps identify whether a person is at risk of heart disease, supporting early diagnosis and preventive care.
 
 The project is implemented in Python using popular data science and machine learning libraries.
 
-🎯 Objectives
+## 🎯 Objectives
 
 Analyze and preprocess cardiovascular health data
 
@@ -16,7 +17,7 @@ Predict the presence of heart disease based on medical features
 
 Gain hands-on experience with an end-to-end ML workflow
 
-🧠 Machine Learning Workflow
+## 🧠 Machine Learning Workflow
 
 Data Loading
 
@@ -36,7 +37,7 @@ Model Evaluation
 
 Prediction & Results
 
-🧪 Technologies & Tools Used
+## 🧪 Technologies & Tools Used
 
 Python
 
@@ -50,7 +51,7 @@ Scikit-learn
 
 Jupyter Notebook
 
-📊 Features Used (Example)
+## 📊 Features Used (Example)
 
 Age
 
@@ -70,7 +71,7 @@ Physical Activity
 
 (Exact features depend on the dataset used)
 
-📈 Model Performance
+## 📈 Model Performance
 
 The trained machine learning model is evaluated using:
 
@@ -103,12 +104,12 @@ Run the Jupyter Notebook
 
 jupyter notebook Cardio_Project.ipynb
 
-📁 Project Structure
+## 📁 Project Structure
 ├── Cardio_Project.ipynb
 ├── README.md
 └── requirements.txt
 
-🔮 Future Improvements
+ ## 🔮 Future Improvements
 
 Hyperparameter tuning
 
@@ -118,9 +119,9 @@ Model deployment using Flask / FastAPI
 
 Web-based prediction interface
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Umar Ali
+## Umar Ali
 🎓 Certified AI Engineer
 🤖 Aspiring AI/ML Engineer
 🌍 Passionate about Machine Learning & Deep Learning
